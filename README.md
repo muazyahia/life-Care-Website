@@ -8,7 +8,7 @@ Frontend for **LiveCare**, a modern e-commerce platform for medical devices and 
 
 **Backend API:** https://live-care-delta.vercel.app/
 
-**Backend Repository:** https://github.com/MoaazYahia-14/live_care
+**Backend Repository:** https://github.com/muazyahia/life-Care-Backend
 
 ---
 
@@ -117,4 +117,4 @@ The frontend communicates with the LiveCare Backend API built with **Node.js**, 
 
 **Backend API:** https://live-care-delta.vercel.app/
 
-**Backend Repository:** https://github.com/MoaazYahia-14/live_care
+**Backend Repository:** https://github.com/muazyahia/life-Care-Backend
